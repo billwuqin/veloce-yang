@@ -41,6 +41,7 @@ The working group will produce the following initial deliverables (existing indi
 Coordination with Other Groups
 
 ICON will coordinate closely with relevant IETF/IRTF groups and external communities to ensure alignment and prevent duplication:
+
 • OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
 • NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
 • ANIMA: On autonomic networking principles and lifecycle concepts for Autonomic Service Agents (RFC 9222).
@@ -50,7 +51,6 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 Proposed Milestones
 
-(Relative to Working Group charter approval)
 • T + 4 months: Adopt Architecture and Requirements document as a WG item.
 • T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
 • T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
