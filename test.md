@@ -24,11 +24,16 @@ Specifically, the working group will address:
 Out of Scope
 
 To maintain a focused scope and avoid overlap with other standards efforts, the ICON Working Group will not:
-• Standardize internal AI/ML model architectures, training data, inference mechanisms, prompt engineering, or internal chain-of-thought reasoning.
-• Define general-purpose agent-to-agent communication protocols (e.g., AGENTPROTO, A2A, or MCP) or agent discovery and naming mechanisms.
-• Define underlying workload identity, authentication, or foundational cryptographic delegation primitives (e.g., WIMSE or OAuth).
-• Define network-device-specific YANG configuration models or replace existing network management protocols (e.g., NETCONF/NETMOD).
-• Standardize post-hoc cross-domain compliance auditing formats (addressed by related security/audit efforts).
+
+* Standardize internal AI/ML model architectures, training data, inference mechanisms, prompt engineering, or internal chain-of-thought reasoning.
+
+* Define general-purpose agent-to-agent communication protocols (e.g., AGENTPROTO, A2A, or MCP) or agent discovery and naming mechanisms.
+
+* Define underlying workload identity, authentication, or foundational cryptographic delegation primitives (e.g., WIMSE or OAuth).
+
+* Define network-device-specific YANG configuration models or replace existing network management protocols (e.g., NETCONF/NETMOD).
+
+* Standardize post-hoc cross-domain compliance auditing formats (addressed by related security/audit efforts).
 
 Deliverables
 
@@ -42,26 +47,26 @@ Coordination with Other Groups
 
 ICON will coordinate closely with relevant IETF/IRTF groups and external communities to ensure alignment and prevent duplication:
 
-• OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
+* OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
 
-• NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
+* NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
 
-• ANIMA: On autonomic networking principles and lifecycle concepts for Autonomic Service Agents (RFC 9222).
+* ANIMA: On autonomic networking principles and lifecycle concepts for Autonomic Service Agents (RFC 9222).
 
-• AGENTPROTO & DAWN: On boundaries between general agent-to-agent messaging, discovery, and supervisory control.
+* AGENTPROTO & DAWN: On boundaries between general agent-to-agent messaging, discovery, and supervisory control.
 
-• OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
+* OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
 
-• BPM: On agent benchmarking metrics, quality gates, and AI-driven network operations research.
+* BPM: On agent benchmarking metrics, quality gates, and AI-driven network operations research.
 
 Proposed Milestones
 
-• T + 4 months: Adopt Architecture and Requirements document as a WG item.
+- T + 4 months: Adopt Architecture and Requirements document as a WG item.
 
-• T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
+- T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
 
-• T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
+- T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
 
-• T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
+- T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
 
-• T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
+- T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
