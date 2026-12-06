@@ -43,16 +43,25 @@ Coordination with Other Groups
 ICON will coordinate closely with relevant IETF/IRTF groups and external communities to ensure alignment and prevent duplication:
 
 • OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
+
 • NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
+
 • ANIMA: On autonomic networking principles and lifecycle concepts for Autonomic Service Agents (RFC 9222).
+
 • AGENTPROTO & DAWN: On boundaries between general agent-to-agent messaging, discovery, and supervisory control.
+
 • OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
+
 • BPM: On agent benchmarking metrics, quality gates, and AI-driven network operations research.
 
 Proposed Milestones
 
 • T + 4 months: Adopt Architecture and Requirements document as a WG item.
+
 • T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
+
 • T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
+
 • T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
+
 • T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
