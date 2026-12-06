@@ -1,8 +1,10 @@
 Intervention, Control, and Observability for Autonomous Agents (ICON) Working Group Charter
 
-• Area: Operations and Management (OPS)
-• Status: Initial Draft Proposal for Discussion (No ICON Working Group currently exists)
-• Mailing List: icon@ietf.org
+* Area: Operations and Management (OPS)
+
+* Status: Initial Draft Proposal for Discussion (No ICON Working Group currently exists)
+
+* Mailing List: icon@ietf.org
 
 Background and Motivation
 
@@ -61,12 +63,12 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 Proposed Milestones
 
-- T + 4 months: Adopt Architecture and Requirements document as a WG item.
+* T + 4 months: Adopt Architecture and Requirements document as a WG item.
 
-- T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
+* T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
 
-- T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
+* T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
 
-- T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
+* T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
 
-- T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
+* T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
