@@ -69,6 +69,10 @@ Proposed Milestones
 
 * T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
 
-* T + 14 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
+* T + 14 months: Adopt Operational and Security Considerations document as a WG item.
 
-* T + 24 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
+* T + 18 months: Submit Agent Behavioral Observability Data Model to the IESG for publication as Proposed Standard.
+
+* T + 22 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
+
+* T + 24 months: Submit Operational and Security Considerations document to the IESG for publication as Informational.
