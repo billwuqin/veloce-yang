@@ -38,7 +38,7 @@ To maintain a focused scope and avoid overlap with other standards efforts, the 
 Deliverables
 
 The working group will produce the following initial deliverables (existing individual Internet-Drafts such as draft-wnd-opsawg-icon-ps, draft-mcw-opsawg-icon-requirements, and draft-pei-opsawg-agentops-observability may serve as starting inputs, though listing them does not imply WG adoption):
-1. Architecture and Requirements for Agent Observability, Control, and Intervention (Informational): Defines the operational gaps, threat/failure modes, architectural components (Supervisory and Enforcement Planes), and functional requirements for runtime agent oversight.
+1. Architecture for Agent Observability, Control, and Intervention (Informational): Defines the operational gaps, threat/failure modes, architectural components (Supervisory and Enforcement Planes), and functional requirements for runtime agent oversight.
 2. Agent Behavioral Observability Data Model (Standards Track): Specifies a structured data model and event schema for streaming continuous agent execution trajectories, state transitions, and behavioral drift signals.
 3. Agent Control and Runtime Intervention Protocol (Standards Track): Specifies application-layer protocol mechanisms and signaling semantics for dynamic guardrail policy updates, authority precedence enforcement, and runtime task intervention (suspend, resume, throttle, terminate, and recovery signaling).
 4. Operational and Security Considerations for Agent Oversight (Informational): Provides deployment guidance on human-on-the-loop escalation, handling partial/in-flight downstream tool executions during intervention, and securing supervisory control channels.
@@ -57,11 +57,11 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 Proposed Milestones
 
-* T + 4 months: Adopt Architecture and Requirements document as a WG item.
+* T + 4 months: Adopt Architecture document as a WG item.
 
 * T + 6 months: Adopt initial drafts for the Agent Behavioral Observability Data Model and the Agent Control and Runtime Intervention Protocol.
 
-* T + 12 months: Submit Architecture and Requirements document to the IESG for publication as Informational.
+* T + 12 months: Submit Architecture document to the IESG for publication as Informational.
 
 * T + 14 months: Adopt Operational and Security Considerations document as a WG item.
 
