@@ -51,10 +51,6 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
 
-* NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
-
-* ANIMA: On autonomic networking principles and lifecycle concepts for Autonomic Service Agents (RFC 9222).
-
 * AGENTPROTO & DAWN: On boundaries between general agent-to-agent messaging, discovery, and supervisory control.
 
 * OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
