@@ -8,7 +8,7 @@ Intervention, Control, and Observability for Autonomous Agents (ICON) Working Gr
 
 Background and Motivation
 
-The growing deployment of Autonomous software agents for AI driven Network operation enables multi-step operational workflows across heterogeneous, multi-vendor environments, yet introduces non-deterministic behaviors that operate across multiple administrative or functional layers and risk operational errors, policy deviations, and security threats. To constrain agents within compliance boundaries, operators rely on AI guardrails — such as input/output filtering, static boundary alignment for high-risk actions.
+The growing deployment of Autonomous software agents for AI driven Network operation enables multi-step operational workflows across heterogeneous, multi-vendor environments, yet introduces non-deterministic behaviors that operate across multiple administrative or functional layers and risk operational errors, policy deviations, and security threats. To constrain agents within compliance boundaries, operators rely on AI guardrails — such as input/output filtering and static boundary alignment for high-risk actions.
 However, as Autonomous agents execute long-running workflows across critical infrastructure, static pre-action guardrails prove insufficient. Operators lack automated oversight infrastructure capable of continuously monitoring agent logic and execution paths at machine speed. When an autonomous agent drifts from its intended goal, exceeds operational guardrails, or triggers cascading changes across tools and sub-agents, supervisors or human operators currently lack standardized interfaces to dynamically update policy constraints or immediately suspend, redirect, or terminate agent execution.
 
 The ICON Working Group addresses these gaps by exploring use cases, deriving functional requirements, and specifying modular solutions—reusing existing IETF protocols where possible — to characterize agent trajectory records, enable continuous behavioral monitoring and evaluation, and standardize runtime intervention, control, and human oversight at both the network and service levels.
@@ -19,8 +19,8 @@ Scope of Work
 The ICON Working Group will specify interoperable architectures, data models, and protocol mechanisms to enable continuous observation, on demand policy enforcement, and runtime intervention for autonomous agents acting on network or infrastructure state for which an operator is accountable. The scope focuses on the observable behavior and supervisory interfaces of agents across trust and management boundaries — not the internal AI models, training methodologies, or reasoning algorithms.
 Specifically, the working group will address:
 1. Architectural Framework: Defining the functional architecture, roles, authority precedence (including hierarchical supervision terminating at human oversight) and interaction workflows between human oversight, the Agent Supervisory Plane (Policy Decision Points/supervisors), and the Agent Enforcement Plane (agents, agent gateways, and tool interfaces).
-2. Agent Observability Data Model: Defining a transport-neutral, non-YANG-specific observability data model to represent agent execution trajectories, runtime behavioral metrics, causal event chains, and measurable anomaly/drift indicators for real-time evaluation and failure attribution.
-3. Dynamic Agent Control Mechanisms: Specifying protocol mechanisms to dynamically push, update, and revoke operational policies, blast-radius constraints,behavioral guardrails, and authority precedence rules before and during agent task execution.
+2. Agent Observability Data Model: Defining a transport-neutral, observability data model (e.g., expressible in JSON/YAML) to represent agent execution trajectories, runtime behavioral metrics, causal event chains, and measurable anomaly/drift indicators for real-time evaluation and failure attribution.
+3. Dynamic Agent Control Mechanisms: Specifying protocol mechanisms to dynamically push, update, and revoke operational policies, blast-radius constraints, behavioral guardrails, and authority precedence rules before and during agent task execution.
 4. Runtime Intervention Mechanisms: Specifying latency-bounded signaling mechanisms allowing supervisors or human operators to pause, throttle, redirect, terminate, or trigger safe-state recovery/rollback of active agent workflows when anomalies or policy violations are detected.
 
 Out of Scope
@@ -53,7 +53,7 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
 
-* BPM: On agent benchmarking metrics, measurable verification criteria, benchmarking methodologies for agent behavioral drift detection.
+* BPM: On agent benchmarking performance metrics, measurable verification criteria, benchmarking methodologies for agent behavioral drift detection.
 
 Proposed Milestones
 
