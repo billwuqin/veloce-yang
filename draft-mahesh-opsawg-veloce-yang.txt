@@ -5,8 +5,8 @@
 Operations and Management Area Working Group             M. Jethanandani
 Internet-Draft                                                    Arrcus
 Intended status: Informational                                     Q. Wu
-Expires: 9 June 2027                                              Huawei
-                                                         6 December 2026
+Expires: 10 June 2027                                             Huawei
+                                                         7 December 2026
 
 
            YANG deVELopment PrOCEss and maintenance (VELOCE)
@@ -58,7 +58,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 9 June 2027.
+   This Internet-Draft will expire on 10 June 2027.
 
 Copyright Notice
 
