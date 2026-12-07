@@ -33,9 +33,7 @@ To maintain a focused scope and avoid overlap with other standards efforts, the 
 
 * Define underlying workload identity, authentication, or foundational cryptographic delegation primitives (e.g., WIMSE or OAuth).
 
-* Define network-device-specific YANG configuration models or replace existing network management protocols (e.g., NETCONF/NETMOD).
-
-* Standardize post-hoc cross-domain compliance auditing formats (addressed by related security/audit efforts).
+* Standardize post-hoc cross-domain compliance auditing formats (addressed by related Security/AUDIT efforts).
 
 Deliverables
 
