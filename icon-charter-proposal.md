@@ -47,7 +47,9 @@ Coordination with Other Groups
 
 ICON will coordinate closely with relevant IETF/IRTF groups and external communities to ensure alignment and prevent duplication:
 
-* OPSAWG & NMOP: On operational requirements, network management integration, and alignment with network-specific agent supervision efforts.
+* OPSAWG & NMOP: On operational requirements, network management integration, and alignment with using network management agent for intent based network operation (such as AINETOPS).
+
+* NETMOD & NETCONF: On interactions between agent enforcement planes and underlying network configuration/telemetry interfaces.
 
 * AGENTPROTO & DAWN: On boundaries between general agent-to-agent messaging, discovery, and supervisory control.
 
