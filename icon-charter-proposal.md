@@ -16,7 +16,7 @@ The ICON Working Group addresses these gaps by exploring use cases, deriving fun
 
 Scope of Work
 
-The ICON Working Group will specify interoperable architectures, data models, and protocol mechanisms to enable continuous observation, on demand policy enforcement, and runtime intervention for autonomous agents acting on network or infrastructure state. While the human network operator (and their organization) remains strictly accountable for infrastructure state and agent actions, autonomous agents act as attributable entities operating under bounded, delegated authority. The scope focuses on the observable behavior,attribution records, and supervisory interfaces of agents across trust and management boundaries — not the internal AI models, training methodologies, or reasoning algorithms.
+The ICON Working Group will specify interoperable architectures, data models, and protocol mechanisms to enable continuous observation, on demand policy enforcement, and runtime intervention for autonomous agents acting on network or infrastructure state. While the human network operator (and their organization) remains strictly accountable for infrastructure state and agent actions, autonomous agents act as attributable entities operating under bounded, delegated authority. The scope focuses on the observable behavior, attribution records, and supervisory interfaces of agents across trust and management boundaries — not the internal AI models, training methodologies, or reasoning algorithms.
 Specifically, the working group will address:
 1. Architectural Framework: Defining the functional architecture, roles, authority precedence (where operational accountability and final authority terminate at human oversight) and interaction workflows between human oversight, the Agent Supervisory Plane (Policy Decision Points/supervisors), and the Agent Enforcement Plane. The architecture will support deployments across varying visibility and trust boundaries — accommodating both directly instrumented, managed agents and unmanaged or external agents where observation and enforcement occur strictly at mediating gateways and tool interfaces.
 2. Agent Observability Data Model: Defining a transport-neutral, observability data model (e.g., defined in YANG or CDDL, expressible in JSON/YAML/CBOR) to represent agent execution trajectories, runtime behavioral metrics, causal event chains, and measurable anomaly/drift indicators. This model ensures fine-grained attribution and traceability - linking specific infrastructure changes to the responsible agent instance, delegated scope, and triggering workflow step for real-time evaluation and post-incident debugging.
@@ -27,11 +27,14 @@ Out of Scope
 
 To maintain a focused scope and avoid overlap with other standards efforts, the ICON Working Group will not:
 
-* Standardize internal AI/ML model architectures, training data, inference mechanisms, prompt engineering, or internal chain-of-thought reasoning.
+* Standardize internal AI/ML model architectures, training data, inference mechanisms, prompt engineering, or proprietary internal chain-of-thought reasoning formats.
 
 * Define general-purpose agent-to-agent communication protocols (e.g., AGENTPROTO, A2A, or MCP) or agent discovery and naming mechanisms.
 
 * Define underlying workload identity, authentication, or foundational cryptographic delegation primitives (e.g., WIMSE or OAuth).
+
+* Define underlying network-layer telemetry, fault management, or service-assurance protocols (reusing existing mechanisms such as YANG-Push, IPFIX,
+  and BMP for underlying network state  correlation)
 
 * Standardize post-hoc cross-domain compliance auditing formats (addressed by related Security/AUDIT efforts).
 
