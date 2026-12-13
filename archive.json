@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-10T12:57:26.708805+00:00",
+  "timestamp": "2026-12-13T11:39:16.372645+00:00",
   "repo": "billwuqin/veloce-yang",
   "labels": [
     {
@@ -180,6 +180,103 @@
       "mergeCommit": null,
       "comments": [],
       "reviews": []
+    },
+    {
+      "number": 6,
+      "id": "PR_kwDOScOJ9M8AAAABV_xZew",
+      "title": "Reductions in text and clarifications",
+      "url": "https://github.com/billwuqin/veloce-yang/pull/6",
+      "state": "MERGED",
+      "author": "AdrianFarrel",
+      "authorAssociation": "CONTRIBUTOR",
+      "assignees": [],
+      "labels": [],
+      "body": "- Make intro shorter\n- Remove text talking about operation of networks\n- Minor clarifications\n- Nits\n- Formatting",
+      "createdAt": "2026-12-11T08:08:35Z",
+      "updatedAt": "2026-12-11T08:37:27Z",
+      "baseRepository": "billwuqin/veloce-yang",
+      "baseRefName": "main",
+      "baseRefOid": "21b4d56ce7c35fbb04e18177ad68bc0ab9240d66",
+      "headRepository": "AdrianFarrel/veloce-yang",
+      "headRefName": "patch-1",
+      "headRefOid": "009fe97dac75d6dcba8ab4cced160e6cc581c924",
+      "closedAt": "2026-12-11T08:37:27Z",
+      "mergedAt": "2026-12-11T08:37:27Z",
+      "mergedBy": "billwuqin",
+      "mergeCommit": {
+        "oid": "5aab578cfe28452a591669d9b3f7d556f2cfe19b"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOScOJ9M8AAAABdz0BAA",
+          "commit": {
+            "abbreviatedOid": "009fe97"
+          },
+          "author": "danielkinguk",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-11T08:31:40Z",
+          "updatedAt": "2026-12-11T08:31:40Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOScOJ9M8AAAABdz5N1A",
+          "commit": {
+            "abbreviatedOid": "009fe97"
+          },
+          "author": "billwuqin",
+          "authorAssociation": "OWNER",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-11T08:37:16Z",
+          "updatedAt": "2026-12-11T08:37:16Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "PR_kwDOScOJ9M8AAAABWAdc_Q",
+      "title": "Revise background and scope for ICON Working Group",
+      "url": "https://github.com/billwuqin/veloce-yang/pull/7",
+      "state": "MERGED",
+      "author": "danielkinguk",
+      "authorAssociation": "CONTRIBUTOR",
+      "assignees": [],
+      "labels": [],
+      "body": "- Updated background and motivation section to clarify the need for interoperable mechanisms for observing and controlling autonomous agents. \n- Revised scope of work to emphasise accountability and supervisory decision-making processes.\n- Revised out of scope items.",
+      "createdAt": "2026-12-11T09:00:33Z",
+      "updatedAt": "2026-12-11T11:24:22Z",
+      "baseRepository": "billwuqin/veloce-yang",
+      "baseRefName": "main",
+      "baseRefOid": "5aab578cfe28452a591669d9b3f7d556f2cfe19b",
+      "headRepository": "danielkinguk/veloce-yang",
+      "headRefName": "patch-1",
+      "headRefOid": "c76a5222e20aaa8bf4f041a81e9519b534595958",
+      "closedAt": "2026-12-11T11:24:22Z",
+      "mergedAt": "2026-12-11T11:24:22Z",
+      "mergedBy": "billwuqin",
+      "mergeCommit": {
+        "oid": "4fa7658b1e2500a9c55fd226c0fe9d3f6488e1ea"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOScOJ9M8AAAABd186oA",
+          "commit": {
+            "abbreviatedOid": "c76a522"
+          },
+          "author": "billwuqin",
+          "authorAssociation": "OWNER",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-11T11:22:45Z",
+          "updatedAt": "2026-12-11T11:22:45Z",
+          "comments": []
+        }
+      ]
     }
   ]
 }
