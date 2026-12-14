@@ -10,6 +10,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 - BOF proponents:
 
    - Qin Wu <billwu@huawei.com>
+   - Giuseppe Fioccola <giuseppe.fioccola@huawei.com>
    - Daniele Ceccarelli <dceccare@cisco.com>
    - Daniel King <d.king@lancaster.ac.uk>
    - Reza Rokui <rrokui@ciena.com>
