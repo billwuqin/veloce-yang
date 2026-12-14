@@ -8,14 +8,15 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 - Status: WG forming
 - Responsible AD: Mahesh Jethanandani <mjethanandani@gmail.com>
 - BOF proponents:
-   Qin Wu <billwu@huawei.com>
-   Daniele Ceccarelli <dceccare@cisco.com>
-   Daniel King <d.king@lancaster.ac.uk>
-   Reza Rokui <rrokui@ciena.com>
-   Swamynathan B swamynathan.b.ietf@outlook.com
-   Zhenqiang Li lizhenqiang@chinamobile.com
-   Luis M. Contreras luismiguel.contrerasmurillo@telefonica.com
-   Cheng Zhou zhouchengyjy@chinamobile.com
+
+   - Qin Wu <billwu@huawei.com>
+   - Daniele Ceccarelli <dceccare@cisco.com>
+   - Daniel King <d.king@lancaster.ac.uk>
+   - Reza Rokui <rrokui@ciena.com>
+   - Swamynathan B swamynathan.b.ietf@outlook.com
+   - Zhenqiang Li lizhenqiang@chinamobile.com
+   - Luis M. Contreras luismiguel.contrerasmurillo@telefonica.com
+   - Cheng Zhou zhouchengyjy@chinamobile.com
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
@@ -49,14 +50,14 @@ This effort is expected to specify interoperable data models and protocol mechan
 
 In order to identify the interoperability gap and make IETF developed building blocks reusable and implmentablable so that the open source projects can adopt and deploy, several of the proponents have already been working on IETF Hackathon open source projects to implement ICON requirements. We have already had some ongoing information exchange and co-ordination with these Hakcathon projects on ICON mailing list in this space.
 
-AgentOps observability and failure diagnosis prototype: 
-https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/agentops
-Agent Control and Enforcement Plane: 
-https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/control_plane
-Agent Control for 4K streaming session handover: 
-https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/ietf-icon-agent-handover
-agent control and uncertainty metadata:
-https://github.com/c4tzzz/MARC
+  - AgentOps observability and failure diagnosis prototype: 
+    - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/agentops
+  - Agent Control and Enforcement Plane: 
+    - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/control_plane
+  - Agent Control for 4K streaming session handover: 
+    - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/ietf-icon-agent-handover
+  - Agent control and uncertainty metadata:
+    - https://github.com/c4tzzz/MARC
 
 
 ## Agenda
