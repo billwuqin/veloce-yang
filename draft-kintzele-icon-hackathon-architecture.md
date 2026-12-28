@@ -1,7 +1,7 @@
 ---
 title: "Implementation Architecture and IETF 127 Hackathon Findings for Intervention, Control, and Observability of Networked Autonomous Agents (ICON)"
 abbrev: "ICON Hackathon Architecture"
-docname: draft-kintzele-icon-hackathon-architecture-latest
+docname: draft-kintzele-icon-hackathon-architecture-00
 category: info
 submissiontype: IETF
 ipr: trust200902
